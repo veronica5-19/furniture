@@ -72,12 +72,7 @@ public class DataProcessingViewController
                 try {
                     Furniture f = (Furniture) ois.readObject();
                     if (furnitureTypeFilterCB.getValue().equals(f.getType()) && f.getPrice() < Float.parseFloat(priceFilterTF.getText()) && importedOnlyTF.isSelected() == f.isImported()) {
-                        furnitureTableView.getItems().add(f);
-
-                        furnitureTableView.getItems().add(f);
-                    }
-
-
+                        furnitureTableView.getItems().add(f);}
                 } catch (EOFException e ){
                     break;
                 }

@@ -32,6 +32,7 @@ public class DataCreationViewController
 
     @javafx.fxml.FXML
     public void initialize() {
+
         typeCB.getItems().addAll("Chair","Table","Bed","Cabinet");
     }
 
